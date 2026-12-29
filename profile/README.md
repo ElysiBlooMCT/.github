@@ -4,7 +4,7 @@
 
 <br />
 
-**Nơi tập hợp các dự án của nhóm: game, server Minecraft, website và nhiều thứ khác.**
+**Nơi tập hợp các dự án của nhóm: game, server , website và nhiều thứ khác.**
 
 <br />
 
