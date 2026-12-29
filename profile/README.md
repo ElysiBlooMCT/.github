@@ -77,5 +77,9 @@ Phát hiện lỗi hoặc có đề xuất mới? Hãy mở một **Issue** tạ
 <br />
 
 <div align="center">
-<sub>© ElysiBlooMCT/2026 ESCT · Petals, pixels &amp; packets.</sub>
+
+<img src="https://raw.githubusercontent.com/ElysiBlooMCT/.github/main/profile/logo.png" alt="ElysiBlooMCT" width="50" />
+
+<sub>© ElysiBlooMCT · Petals, pixels &amp; packets.</sub>
+
 </div>
