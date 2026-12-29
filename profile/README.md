@@ -1,17 +1,16 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ElysiBlooMCT/.github/main/profile/logo.png" alt="ElysiBlooMCT" width="480" />
+<img src="https://raw.githubusercontent.com/ElysiBlooMCT/.github/main/profile/logo.png" alt="ESCT — ElysiBlooMCT" width="460" />
+
+<h3>ESCT · ElysiBlooMCT</h3>
+
+**Không gian dự án của ESCT (ElysiBlooMCT): game, server, website và hạ tầng phần mềm.**
 
 <br />
 
-**Nơi tập hợp các dự án của nhóm: game, server , website và nhiều thứ khác.**
-
-<br />
-
-[![Shadow Edict](https://img.shields.io/badge/Shadow_Edict-Game-f81a8a?style=for-the-badge&logo=gamepad&logoColor=white)](https://shadow.elysibloomct.qzz.io)
+[![Shadow Edict](https://img.shields.io/badge/Shadow_Edict-Game-f81a8a?style=for-the-badge&logo=gamepad&logoColor=white)](https://shadow.elysibloomct.com)
 [![Minecraft Server](https://img.shields.io/badge/Minecraft-Server-78082a?style=for-the-badge&logo=minecraft&logoColor=white)](https://mc.elysibloomct.qzz.io)
-![Java](https://img.shields.io/badge/Java-f88ac8?style=for-the-badge&logo=openjdk&logoColor=12050c)
-![Android](https://img.shields.io/badge/Android-12050c?style=for-the-badge&logo=android&logoColor=f88ac8)
+[![GitHub Org](https://img.shields.io/badge/ESCT-Repositories-12050c?style=for-the-badge&logo=github&logoColor=f88ac8)](https://github.com/orgs/ElysiBlooMCT/repositories)
 
 </div>
 
@@ -21,7 +20,7 @@
 
 ### 🗡️ Shadow Edict: Ám Lệnh
 
-Game hành động platformer 2D viết bằng **libGDX** (Java) + Box2D, chạy trên **Windows, macOS, Linux và Android**, có chế độ chơi trực tuyến và hệ thống bạn bè.
+Game hành động platformer 2D viết bằng **libGDX** (Java) và **Box2D**, hỗ trợ **Windows, macOS, Linux và Android**, tích hợp chế độ chơi trực tuyến cùng hệ thống bạn bè.
 
 <div align="center">
 
@@ -30,35 +29,35 @@ Game hành động platformer 2D viết bằng **libGDX** (Java) + Box2D, chạy
 </div>
 
 | Chế độ | Mô tả |
-| :-- | :-- |
-| 📖 **Cốt truyện** | 3 màn Thành Cổ, Bến Cảng, Pháo Đài, có trùm cuối màn. |
-| ⚔️ **Đại chiến 5v5** | Phòng trực tuyến tới 10 người, 2 phe tranh giành chiến thắng. |
-| 🥊 **Đấu trường 1v1** | Tạo hoặc vào phòng bằng mã, mời bạn bè. |
+| :--- | :--- |
+| 📖 **Cốt truyện** | 3 màn Thành Cổ, Bến Cảng, Pháo Đài với trùm cuối từng màn. |
+| ⚔️ **Đại chiến 5v5** | Phòng trực tuyến tối đa 10 người, chia 2 phe tranh giành chiến thắng. |
+| 🥊 **Đấu trường 1v1** | Tạo hoặc vào phòng bằng mã để thách đấu bạn bè. |
 | 🤝 **Hợp tác 2 người** | Cùng vượt ải trên một bản đồ chung. |
 
-🌐 [Website](https://shadow.elysibloomct.qzz.io) · 📥 [Tải game](https://github.com/ElysiBlooMCT/Shadow_Edict_Game/releases/latest) · 💻 [Mã nguồn](https://github.com/ElysiBlooMCT/Shadow_Edict_Game)
+🌐 [Website](https://shadow.elysibloomct.com) · 📥 [Tải game](https://github.com/ElysiBlooMCT/Shadow_Edict_Game/releases/latest) · 💻 [Mã nguồn](https://github.com/ElysiBlooMCT/Shadow_Edict_Game)
 
 ---
 
-### ⛏️ ElysiBlooMCT Minecraft Server
+### ⛏️ ESCT Minecraft Server
 
-Server Minecraft cho những người thích xây dựng, khám phá và tạo nên kỷ niệm cùng cộng đồng. Chơi được trên **Java Edition** và **Bedrock / PE**.
+Máy chủ Minecraft dành cho người chơi yêu thích xây dựng, khám phá và trải nghiệm cộng đồng, hỗ trợ chơi chéo giữa **Java Edition** và **Bedrock / PE**.
 
 | Phiên bản | Địa chỉ | Port |
-| :-- | :-- | :-- |
-| ☕ **Java Edition** | `mc.elysibloomct.qzz.io` | mặc định |
+| :--- | :--- | :--- |
+| ☕ **Java Edition** | `mc.elysibloomct.qzz.io` | Mặc định (`25565`) |
 | 📱 **Bedrock / PE** | `mc.elysibloomct.qzz.io` | `36918` |
 
 🌐 [Website](https://mc.elysibloomct.qzz.io) · 📜 [Luật server](https://mc.elysibloomct.qzz.io/rules/) · 📝 [Nhật ký cập nhật](https://mc.elysibloomct.qzz.io/changelog/) · 🎮 [Cách tham gia](https://mc.elysibloomct.qzz.io/join/)
 
 ---
 
-## 📦 Các repo
+## 📦 Kho lưu trữ
 
 | Repo | Mô tả |
-| :-- | :-- |
-| [**Shadow_Edict_Game**](https://github.com/ElysiBlooMCT/Shadow_Edict_Game) | Game platformer 2D Shadow Edict: Ám Lệnh (libGDX, Desktop và Android) kèm server và website. |
-| [**ElyMCWebsite**](https://github.com/ElysiBlooMCT/ElyMCWebsite) | Website của server Minecraft (HTML/CSS/JS thuần, chạy trên GitHub Pages). |
+| :--- | :--- |
+| [**Shadow_Edict_Game**](https://github.com/ElysiBlooMCT/Shadow_Edict_Game) | Game platformer 2D *Shadow Edict: Ám Lệnh* (libGDX, Desktop & Android) kèm server và website. |
+| [**ElyMCWebsite**](https://github.com/ElysiBlooMCT/ElyMCWebsite) | Website cho máy chủ Minecraft (HTML/CSS/JS thuần, triển khai trên GitHub Pages). |
 
 ## 🛠️ Công nghệ
 
@@ -71,14 +70,12 @@ Server Minecraft cho những người thích xây dựng, khám phá và tạo n
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 
-## 🤝 Đóng góp
+## 🤝 Đóng góp & Bản quyền
 
-Thấy lỗi hoặc có ý tưởng hay? Mở một **Issue** ở repo của dự án tương ứng. Mỗi repo có quy định riêng về bản quyền, xem phần cuối README của repo đó trước khi dùng lại mã nguồn hay hình ảnh.
+Phát hiện lỗi hoặc có đề xuất mới? Hãy mở một **Issue** tại kho lưu trữ tương ứng. Mỗi dự án áp dụng điều khoản bản quyền riêng — vui lòng kiểm tra phần cuối `README` của từng repo trước khi sử dụng lại mã nguồn hoặc tài nguyên hình ảnh.
 
 <br />
 
 <div align="center">
-
-<sub>© ElysiBlooMCT · Crafted with pink magic 🌸</sub>
-
+<sub>© 2026 ESCT (ElysiBlooMCT) · Forged in crystal light ✧</sub>
 </div>
