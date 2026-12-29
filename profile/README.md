@@ -78,8 +78,10 @@ Phát hiện lỗi hoặc có đề xuất mới? Hãy mở một **Issue** tạ
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ElysiBlooMCT/.github/main/profile/logo.png" alt="ElysiBlooMCT" width="50" />
+<img src="https://raw.githubusercontent.com/ElysiBlooMCT/.github/main/profile/logo.png" alt="ElysiBlooMCT" width="120" />
 
-<sub>© ElysiBlooMCT · Petals, pixels &amp; packets.</sub>
+<sub>Petals, pixels &amp; packets</sub>
+
+<sub>© 2026 ESCT</sub>
 
 </div>
