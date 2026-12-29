@@ -75,11 +75,10 @@ Máy chủ Minecraft dành cho người chơi yêu thích xây dựng, khám ph�
 Phát hiện lỗi hoặc có đề xuất mới? Hãy mở một **Issue** tại kho lưu trữ tương ứng. Mỗi dự án áp dụng điều khoản bản quyền riêng — vui lòng kiểm tra phần cuối `README` của từng repo trước khi sử dụng lại mã nguồn hoặc tài nguyên hình ảnh.
 
 <br />
-
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/ElysiBlooMCT/.github/main/profile/logo.png" alt="ElysiBlooMCT" width="50" />
-
-<sub>© ElysiBlooMCT · Petals, pixels &amp; packets.</sub>
-
+<img src="https://raw.githubusercontent.com/ElysiBlooMCT/.github/main/profile/logo.png" alt="ElysiBlooMCT" width="120" />
+<div align="center">
+<sub>Petals, pixels &amp; packets</sub>
+<div align="center">
+<sub><sub>© 2026 ESCT</sub></sub>
 </div>
