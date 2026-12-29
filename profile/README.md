@@ -61,14 +61,14 @@ Máy chủ Minecraft dành cho người chơi yêu thích xây dựng, khám ph�
 
 ## 🛠️ Công nghệ
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Java](https://img.shields.io/badge/Java-f81a8a?style=flat-square&logo=openjdk&logoColor=white)
+![Android](https://img.shields.io/badge/Android-f88ac8?style=flat-square&logo=android&logoColor=12050c)
+![Node.js](https://img.shields.io/badge/Node.js-78082a?style=flat-square&logo=nodedotjs&logoColor=white)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-f81a8a?style=flat-square&logo=socketdotio&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-f88ac8?style=flat-square&logo=html5&logoColor=12050c)
+![CSS3](https://img.shields.io/badge/CSS3-78082a?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-f81a8a?style=flat-square&logo=javascript&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-f88ac8?style=flat-square&logo=cloudflare&logoColor=12050c)
 
 ## 🤝 Đóng góp & Bản quyền
 
