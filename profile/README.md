@@ -82,6 +82,6 @@ Phát hiện lỗi hoặc có đề xuất mới? Hãy mở một **Issue** tạ
 
 <sub>Petals, pixels &amp; packets</sub>
 
-<sub>© 2026 ESCT</sub>
+<sub><sub>© 2026 ESCT</sub></sub>
 
 </div>
