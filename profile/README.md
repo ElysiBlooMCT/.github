@@ -77,5 +77,5 @@ Phát hiện lỗi hoặc có đề xuất mới? Hãy mở một **Issue** tạ
 <br />
 
 <div align="center">
-<sub>© 2026 ESCT (ElysiBlooMCT) · Forged in crystal light ✧</sub>
+<sub>© ElysiBlooMCT/2026 ESCT · Petals, pixels &amp; packets.</sub>
 </div>
